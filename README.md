@@ -1,4 +1,4 @@
-# House Price per aana Prediction in kathmandu valley
+# House price per aana Prediction in kathmandu valley
 
 This is a machine learning project that predicts house prices per aana in kathmandu .
 
