@@ -3,7 +3,7 @@
 This is a machine learning project that predicts house prices per aana in kathmandu .
 
 ## What This Project Does
-- Cleans and processes house price data
+- Performs EDA , Cleans and processes house price data 
 - Converts different area units (Ropani, Aana, Sqft) to standard Aana
 - Extracts neighborhoods from addresses
 - Encodes categories (City, Amenities, etc.)
